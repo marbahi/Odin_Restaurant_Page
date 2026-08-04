@@ -1,0 +1,156 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap');
+
+:root {
+    --warna-coklat: #3e1f1c;
+    --warna-putih: #f3f2e7;
+    --warna-bata: #c55a55;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: var(--warna-coklat);
+}
+
+header {
+    background-color: var(--warna-putih);
+    color: var(--warna-coklat);
+}
+
+nav {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 8px 16px;
+}
+
+#brand {
+    font-family: 'Playfair Display', serif;
+    font-size: 14px;
+}
+
+#navigation {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 8px;
+}
+
+#navigation button {
+    width: auto;
+    font-size: 16px;
+    padding: 8px 16px;
+    color: var(--warna-coklat);
+    background-color: var(--warna-putih);
+    border: 0;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-weight: 500;
+}
+
+#content {
+    margin: 96px 16px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: var(--warna-putih);
+}
+
+#hero-section{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#hero-section button {
+    width: auto;
+    font-size: 14px;
+    padding: 12px 24px;
+    color: var(--warna-putih);
+    background-color: var(--warna-coklat);
+    border: solid 1px var(--warna-putih);
+    border-radius: 24px;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    transition: backgroud-color 0.5s, color 0.5s;
+}
+
+#hero-section button:hover {
+    color: var(--warna-coklat);
+    background-color: var(--warna-putih);
+}
+
+#hero-section h1 {
+    font-size: 128px;
+    text-align: center;
+    font-family: 'Playfair Display', serif;
+    font-weight: 400;
+    margin: 64px 0px;
+}
+
+#hero-section p {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 18px;
+}
+
+#cta-button {
+    display: flex;
+    margin: 48px 0px;
+    gap: 24px;
+}
+
+#cta-button button{
+    font-size: 16px;
+    padding: 16px 32px;
+    border-radius: 32px;
+    transition: font-size 0.5s;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+#cta-button button:hover{
+    font-size: 20px;
+    /* padding: 16px 32px;
+    border-radius: 32px; */
+}
+
+#cta-button button.contact{
+    color: var(--warna-putih);
+    background-color: var(--warna-bata);
+    border: 0;
+}
+
+#cta-button button.menu{
+    color: var(--warna-putih);
+    background-color: var(--warna-coklat);
+    border: solid 1px var(--warna-putih);
+}
+
+#performance-cards {
+    display: flex;
+    gap: 20px;
+}
+
+#performance-cards .card{
+    width: 250px;
+    height: 125px;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(243, 242, 231, 0.15);
+    border-radius: 8px;
+}
+
+#performance-cards .card h3{
+    font-size: 32px;
+    margin: 0;
+    margin-bottom: 4px;
+    color: #c55b55c9;
+    font-family: 'Playfair Display', serif;
+}
+
+#performance-cards .card p{
+    font-size: 14px;
+    margin: 0;
+    color: rgba(243, 242, 231, 0.75);
+    font-family: 'Plus Jakarta Sans', sans-serif;
+}
