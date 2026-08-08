@@ -1,4 +1,4 @@
 import "./styles.css";
-import { HomeContent } from "./home.js";
+// import { HomeContent } from "./home.js";
 
-HomeContent;
+// HomeContent;
