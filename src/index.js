@@ -1,3 +1,4 @@
 import "./styles.css";
+import { HomeContent } from "./home.js";
 
-console.log("Testing");
+HomeContent;

@@ -55,13 +55,13 @@ nav {
     color: var(--warna-putih);
 }
 
-#hero-section{
+.hero-section{
     display: flex;
     flex-direction: column;
     align-items: center;
 }
 
-#hero-section button {
+.hero-section button {
     width: auto;
     font-size: 14px;
     padding: 12px 24px;
@@ -73,12 +73,12 @@ nav {
     transition: backgroud-color 0.5s, color 0.5s;
 }
 
-#hero-section button:hover {
+.hero-section button:hover {
     color: var(--warna-coklat);
     background-color: var(--warna-putih);
 }
 
-#hero-section h1 {
+.hero-section h1 {
     font-size: 128px;
     text-align: center;
     font-family: 'Playfair Display', serif;
@@ -86,18 +86,26 @@ nav {
     margin: 64px 0px;
 }
 
-#hero-section p {
+h1.above {
+    margin-bottom: 0;
+}
+
+h1.below {
+    margin-top: 0;
+}
+
+.hero-section p {
     font-family: 'Plus Jakarta Sans', sans-serif;
     font-size: 18px;
 }
 
-#cta-button {
+.cta-button {
     display: flex;
     margin: 48px 0px;
     gap: 24px;
 }
 
-#cta-button button{
+.cta-button button{
     font-size: 16px;
     padding: 16px 32px;
     border-radius: 32px;
@@ -105,30 +113,30 @@ nav {
     font-family: 'Plus Jakarta Sans', sans-serif;
 }
 
-#cta-button button:hover{
+.cta-button button:hover{
     font-size: 20px;
     /* padding: 16px 32px;
     border-radius: 32px; */
 }
 
-#cta-button button.contact{
+.cta-button button.contact{
     color: var(--warna-putih);
     background-color: var(--warna-bata);
     border: 0;
 }
 
-#cta-button button.menu{
+.cta-button button.menu{
     color: var(--warna-putih);
     background-color: var(--warna-coklat);
     border: solid 1px var(--warna-putih);
 }
 
-#performance-cards {
+.performance-cards {
     display: flex;
     gap: 20px;
 }
 
-#performance-cards .card{
+.performance-cards .card{
     width: 250px;
     height: 125px;
     display: flex;
@@ -140,7 +148,7 @@ nav {
     border-radius: 8px;
 }
 
-#performance-cards .card h3{
+.performance-cards .card h3{
     font-size: 32px;
     margin: 0;
     margin-bottom: 4px;
@@ -148,7 +156,7 @@ nav {
     font-family: 'Playfair Display', serif;
 }
 
-#performance-cards .card p{
+.performance-cards .card p{
     font-size: 14px;
     margin: 0;
     color: rgba(243, 242, 231, 0.75);
