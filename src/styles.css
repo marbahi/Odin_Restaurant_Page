@@ -204,3 +204,42 @@ div img {
     font-size: 24px;
     margin-bottom: 4px;
 }
+
+/* About */
+.storiesGroup {
+    width: 750px;
+    background-color: var(--warna-putih);
+    color: var(--warna-coklat);
+    padding: 32px 32px;
+    border-radius: 16px;
+    margin-bottom: 12px;
+}
+
+.storiesGroup p {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 18px;
+    padding: 0;
+}
+
+.storiesGroup p.top{
+    margin: 0px 0px 16px 0px;
+}
+
+.storiesGroup p.below{
+    margin-top: 16px 0px 0px 0px;
+}
+
+.poinGroup {
+    display: flex;
+    gap: 12px;
+}
+
+.poinGroup .Poin {
+    width: 234px;
+    padding: 16px 16px;
+    background-color: var(--warna-putih);
+    color: var(--warna-coklat);
+    text-align: center;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    border-radius: 16px;
+}
