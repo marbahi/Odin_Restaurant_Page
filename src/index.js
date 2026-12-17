@@ -1,4 +1,7 @@
 import "./styles.css";
-// import { HomeContent } from "./home.js";
 
 // HomeContent;
+//import { HomeContent } from "./home.js";
+
+// MenuContent
+//import { MenuContent } from "./menu.js";
