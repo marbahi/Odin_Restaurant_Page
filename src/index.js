@@ -5,3 +5,6 @@ import "./styles.css";
 
 // MenuContent
 //import { MenuContent } from "./menu.js";
+
+// AboutContent
+import { AboutContent } from "./about.js";
