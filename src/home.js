@@ -115,4 +115,4 @@ function createHome() {
     content.appendChild(performances);
 }
 
-export const HomeContent = createHome();
+export const HomeContent = createHome;

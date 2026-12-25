@@ -67,4 +67,4 @@ function createContact() {
     reserveCard.appendChild(pEl6);
 }
 
-export const ContactContent = createContact();
+export const ContactContent = createContact;

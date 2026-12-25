@@ -63,4 +63,4 @@ function createAboutCard(poinData) {
     return poinCard;
 }
 
-export const AboutContent = createAbout();
+export const AboutContent = createAbout;

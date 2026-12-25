@@ -59,4 +59,4 @@ function createMenuCard(menuData) {
     return cardFood;
 }
 
-export const MenuContent = createMenu();
+export const MenuContent = createMenu;
