@@ -205,7 +205,7 @@ div img {
     margin-bottom: 4px;
 }
 
-/* About */
+/* About Page */
 .storiesGroup {
     width: 750px;
     background-color: var(--warna-putih);
@@ -226,7 +226,7 @@ div img {
 }
 
 .storiesGroup p.below{
-    margin-top: 16px 0px 0px 0px;
+    margin: 16px 0px 0px 0px;
 }
 
 .poinGroup {
@@ -242,4 +242,32 @@ div img {
     text-align: center;
     font-family: 'Plus Jakarta Sans', sans-serif;
     border-radius: 16px;
+}
+
+/* Contact Page*/
+.infoGroup {
+    display: flex;
+    flex-direction: row;
+    gap: 32px;
+}
+
+div.info {
+    width: 300px;
+    background-color: var(--warna-putih);
+    color: var(--warna-coklat);
+    padding: 16px 32px;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    border-radius: 16px;
+    padding-bottom: 32px;
+}
+
+.info h3 {
+    margin: 0;
+    margin-top: 8px;
+    margin-bottom: 16px;
+}
+
+.info p {
+    font-size: 12px;
+    margin: 0;
 }

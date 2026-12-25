@@ -7,4 +7,7 @@ import "./styles.css";
 //import { MenuContent } from "./menu.js";
 
 // AboutContent
-import { AboutContent } from "./about.js";
+// import { AboutContent } from "./about.js";
+
+// ContactContent
+//import { ContactContent } from "./contact.js";
