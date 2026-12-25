@@ -95,7 +95,7 @@ function createHome() {
     const pEl3 = document.createElement("p");
 
     pEl1.textContent = "Years of Excellence";
-    pEl2.textContent = "Siganture Dishes";
+    pEl2.textContent = "Signature Dishes";
     pEl3.textContent = "Fresh Ingredients";
 
     yearCard.appendChild(h3El1);
